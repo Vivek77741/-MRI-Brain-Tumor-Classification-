@@ -157,23 +157,6 @@ history = model.fit(
 )
 ```
 
-## 📈 Performance Metrics
-
-The model achieves the following performance:
-
-- **Overall Accuracy**: 96.8%
-- **Precision**: 95.2%
-- **Recall**: 96.1%
-- **F1-Score**: 95.6%
-
-### Class-wise Performance:
-
-| Tumor Type | Precision | Recall | F1-Score |
-|------------|-----------|--------|----------|
-| Glioma | 94.5% | 95.8% | 95.1% |
-| Meningioma | 96.2% | 95.1% | 95.6% |
-| Pituitary | 97.8% | 98.2% | 98.0% |
-| No Tumor | 92.3% | 95.3% | 93.8% |
 
 ## 🔧 Model Architecture Details
 
